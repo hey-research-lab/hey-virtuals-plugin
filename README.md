@@ -21,7 +21,7 @@ HEY first. It reads only HEY's public API, through the published
 ## Why Robinhood Chain only
 
 This plugin answers for one chain: Robinhood Chain, chain id `4663` (`eip155:4663`), the default of HEY's API (which
-serves Base only to a caller that asks for chain `8453`; this plugin never does). Every function takes
+serves Base and Ethereum only to a caller that asks for chain `8453` or `1`; this plugin never does). Every function takes
 an optional `chain_id` that accepts `4663` or `eip155:4663` only; anything else is refused with
 `unsupported_chain` ("HEY supports Robinhood Chain (4663) only; chain X is not supported.") before
 any request. The ACP provider applies the same rule to a buyer's requirement. (Which chain an ACP
